@@ -31,9 +31,6 @@ cmd
 
 lx api
 
-1919397
-7752529
-
 # 博客
 [LyraVoid/Mizuki](https://github.com/LyraVoid/Mizuki)
 [LyraVoid/Shirone](https://github.com/LyraVoid/Shirone)
