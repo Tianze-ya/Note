@@ -4,6 +4,7 @@ emac
 nvim config
 
 # tac项目
+lx api
 py做后台 websocket通信 node做前端
 java server springboot websocket PorgraSQL 
 go tui Bubble Tea
@@ -29,7 +30,7 @@ cmd
 
 # 我的世界建筑
 
-lx api
+课件
 
 # 博客
 [LyraVoid/Mizuki](https://github.com/LyraVoid/Mizuki)
